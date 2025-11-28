@@ -1,0 +1,20 @@
+# Binaries
+sentinel
+*.o
+*.test
+
+# BPF generated files
+*_bpf*.go
+*_bpf*.o
+
+# Documentation (Internal)
+docs/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
